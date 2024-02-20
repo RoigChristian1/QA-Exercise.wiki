@@ -1,9 +1,9 @@
 ## Welcome to the QA-Exercise wiki!
 
-
-
-
-
+### Explanation:
+What I did is basically a simple test in Cypress that check and endpoint with GET method and verifies that if the country is RU the status should be 403.
+Later I did another test but this time using another country supossing that the response should be 200.
+I had my doubts about this on the exercise: "Authorized users can have limited or all permissions for countries", as I didn't have more information about users and permissions I only add them to the request call, but for sure is a MUST do these tests with different types of roles users in order to have 100% test coverage, also to test all the different countries available 
 
 
 
