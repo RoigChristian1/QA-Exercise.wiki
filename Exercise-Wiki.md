@@ -6,9 +6,10 @@ Later I did another test but this time using another country supossing that the 
 I had my doubts about this on the exercise: "Authorized users can have limited or all permissions for countries", as I didn't have more information about users and permissions I only add them to the request call, but for sure is a MUST do these tests with different types of roles users in order to have 100% test coverage, also to test all the different countries available.
 
 Tests that I would add to the coverage:
-Tests all possible countries with they respective status
-Test access for users (invalid password, inexistent users, etc)
-Test permissions 
+* Tests all possible countries with they respective status.
+* Test access for users (invalid password, inexistent users, etc).
+* Test permissions in combinations with countries allowed.
+* Test the combination between Country Code and Language Code (shown on the api request url)
 
 
 
